@@ -1,0 +1,3 @@
+Enabled,Context,Type,String
+TRUE,"FileName","Contains (Inclusive)","suporte"
+FALSE,"FileType","Required","dxf"
